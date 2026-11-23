@@ -1,0 +1,47 @@
+.discover-assist::before{inset:-63px -30px auto;height:436px;background:radial-gradient(ellipse 45% 48% at 50% 50%,rgba(235,255,158,.3),rgba(235,255,158,0) 85%);filter:blur(10px)}
+.discover-search{position:relative;height:142px;align-items:flex-start;gap:16px;border-radius:18px;padding:16px 14px;box-shadow:0 2px 4px rgba(38,42,33,.06)}
+.discover-search .discover-search-icon{width:19px;height:19px;flex:none}
+.discover-search textarea{flex:1;min-width:0;min-height:90px;border:0;outline:0;resize:none;background:transparent;font:inherit;font-size:14px;line-height:21px;color:#181b16}
+.discover-search textarea::placeholder{color:#999c91}
+.discover-search button{position:absolute;right:14px;bottom:16px;display:grid;place-items:center;width:30px;height:30px;padding:0;border:0;border-radius:50%;background:#015a59}
+.discover-search button:disabled{opacity:.5}
+.discover-search button img{width:18px;height:18px}
+.discover-suggestions{margin-top:38px}
+.discover-suggestions button{background:rgba(242,242,242,.8);border-color:#fff;transition:background-color 180ms ease-in}
+.discover-suggestions button:hover,.discover-suggestions button:focus-visible,.discover-suggestions button.active{background:#f2f2f2;border-color:#fff}
+.discover-suggestions .suggestion-icon{width:17px;height:17px;flex:none}
+.discover-suggestions .suggestion-arrow{width:14px;height:14px;flex:none;transition:transform 180ms ease-in}
+.discover-suggestions button:hover .suggestion-arrow,.discover-suggestions button:focus-visible .suggestion-arrow{transform:translate(2px,-2px)}
+@media(prefers-reduced-motion:reduce){.discover-suggestions button,.discover-suggestions .suggestion-arrow{transition:none}}
+/* Discover page composer and artwork from the marketplace design. */
+.discover-search{height:auto;min-height:107px;display:flex;flex-direction:column;gap:17px;padding:8px;border-radius:24px}
+.discover-search textarea{width:100%;min-height:36px;padding:8px;flex:none}
+.discover-search textarea::placeholder{color:#0c0c09;opacity:.5}
+.discover-search textarea:focus::placeholder{opacity:0}
+.discover-search .discover-composer-actions{display:flex;width:100%;align-items:center;justify-content:space-between}
+.discover-composer-actions>div{display:flex;align-items:center;gap:8px}
+.discover-search .discover-composer-actions button{position:static;display:grid;place-items:center;height:36px;opacity:1}
+.discover-search .discover-add{width:56px;border-radius:999px;background:#f4f4f0;color:#0c0c09}
+.discover-search .discover-mic{width:36px;border-radius:8px;background:transparent;color:#0c0c09}
+.discover-search .discover-send{width:56px;border-radius:999px;background:#365314}
+.discover-search .discover-send:disabled{opacity:1}
+.discover-search .discover-send img{width:18px;height:18px}
+.discover-row-break{display:block;flex-basis:100%;height:0}
+.discover-toolbar .mp-select{display:none}
+.discover-art[class*="discover-art-"]{position:relative;overflow:hidden;background:#f5f5f5;box-shadow:none}
+.discover-art img{display:block;object-fit:contain}
+.discover-art-smart-pos img{width:96px;height:59px}
+.discover-art-google-ads img{width:55px;height:55px}
+.discover-art-zoho-books img{width:53.5px;height:53.5px}
+.discover-art-insights img,.discover-art-campaign-agent img{width:auto;height:auto}
+.discover-art-shipping img{width:61.5px;height:61.5px}
+.discover-art-apple-tap-to-pay img{width:81px;height:66px}
+.discover-art-a910-pos img{width:70.4px;height:56px}
+.discover-art-meta-ads img{width:73px;height:70px;object-position:top}
+.discover-art-intercom img{width:52.5px;height:52.5px}
+@media(max-width:1200px){.discover-row-break{display:none}}
+@media(max-width:700px){.discover-art[class*="discover-art-"]{width:72px;height:72px}.discover-art img{max-width:90%;max-height:90%}}
+.discover-art-chargeback-agent img{width:62px;height:62px;object-fit:contain;border-radius:12px}
+.discover-art-chargeback-agent img{width:auto;height:auto;border-radius:0;transform:translate(.5px,.25px)}
+.discover-art-campaign-agent img{transform:translateY(.5px)}
+.discover-search .discover-send img{filter:brightness(0) invert(1)}

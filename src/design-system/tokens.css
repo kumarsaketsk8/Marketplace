@@ -1,0 +1,15 @@
+/* Observed in Figma nodes 368:4799, 368:4905 and 368:4949. */
+@theme {
+  --font-sans: Inter, "Inter Display", sans-serif;
+  --color-marketplace-canvas: #f3f3f2;
+  --color-marketplace-surface: #ffffff;
+  --color-marketplace-subtle: #f8f8f6;
+  --color-marketplace-muted: #f4f4f0;
+  --color-marketplace-border: #e8e8e3;
+  --color-marketplace-card-border: #f0f0f0;
+  --color-marketplace-ink: #0c0c09;
+  --color-marketplace-secondary: #7c7c67;
+  --color-marketplace-warning-bg: #fef3c6;
+  --color-marketplace-warning-ink: #973c00;
+  --color-marketplace-warning-dot: #fe9a00;
+}

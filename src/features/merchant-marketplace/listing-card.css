@@ -1,0 +1,39 @@
+.discover-listing{position:relative;align-items:center;gap:16px;padding:12px;border:1px solid transparent;border-radius:18px;transition:border-color 180ms ease-in,background-color 180ms ease-in,box-shadow 180ms ease-in}
+.discover-listing:hover,.discover-listing:focus-within{border-color:transparent;background:#f2f2f2;box-shadow:0 1px 1px rgba(29,29,22,.05)}
+.discover-art{width:96px;height:96px;border-radius:12px}
+.discover-art svg{width:28px;height:28px}
+.discover-listing-title{justify-content:flex-start;flex-wrap:wrap;gap:6px}
+.discover-listing-title button{display:inline-flex;align-items:center;gap:6px}
+.discover-hover-arrow{position:absolute;right:12px;top:12px;width:18px;height:18px;opacity:0;transform:translate(-3px,3px);transition:opacity 180ms ease-in,transform 180ms ease-in;pointer-events:none}
+.discover-listing:hover .discover-hover-arrow,.discover-listing:focus-within .discover-hover-arrow{opacity:1;transform:translateX(0)}
+.discover-pine-tag{display:inline-flex;align-items:center;border:1px solid #dfe8e0;background:#fff;color:#657b61;border-radius:999px;padding:3px 9px;font-size:11px;font-weight:500}
+.discover-card-meta{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:12px}
+.discover-listing-meta{gap:6px;line-height:20px;color:#7c7c67;margin-top:0;font-size:14px}
+.discover-star{width:20px;height:20px;display:grid;place-items:center;background:#fef3c6;border-radius:50%}
+.discover-listing-meta img{width:12px;height:11px;display:block}
+.discover-listing-body>p{margin:4px 0 0;color:#7c7c67;font-size:14px;line-height:20px;max-width:384px}
+.discover-listing-title button{font-size:16px;line-height:24px}
+.discover-compare{position:absolute;right:12px;bottom:12px;top:auto;margin:0;display:inline-flex;align-items:center;gap:8px;padding:0;background:transparent;border:0;color:#7c7c67;font-size:14px;font-weight:400;opacity:0;transform:translateY(3px);transition:opacity 180ms ease-in,transform 180ms ease-in}
+.discover-compare-indicator{width:16px;height:16px;display:grid;place-items:center;flex:none;border:1px solid #e8e8e3;border-radius:50%;background:white}
+.discover-compare[aria-pressed="true"] .discover-compare-indicator{border-color:#658b68;color:#3f6f45}
+.discover-listing:hover .discover-compare,.discover-listing:focus-within .discover-compare,.discover-compare[aria-pressed="true"]{opacity:1;transform:translateY(0)}
+.discover-listing-title{padding-right:24px}
+.discover-listing{min-height:131px}
+.discover-listing:hover .discover-card-meta,.discover-listing:focus-within .discover-card-meta,.discover-listing:has(.discover-compare[aria-pressed="true"]) .discover-card-meta{padding-right:140px}
+.discover-suggestions button{border-radius:999px}
+.discover-assist{position:relative;isolation:isolate;overflow:hidden;background:#fff;border:0;border-radius:0;padding:28px 32px 90px 0}
+.discover-assist::before{content:"";position:absolute;z-index:-1;inset:0;pointer-events:none;background:radial-gradient(ellipse 45% 42% at 50% 47%,rgba(235,255,158,.28),rgba(245,183,192,.20) 45%,rgba(255,112,226,0) 85%);filter:blur(10px)}
+.discover-assist-copy h2{font-size:24px;line-height:32px;letter-spacing:-.5px}
+.discover-search{border-radius:32px}
+.discover-suggestions{display:flex;flex-wrap:wrap;gap:16px 24px;margin-top:38px}
+.discover-suggestions button{flex:0 0 auto;min-height:42px;background:#fff;border-color:#e8e8e3;padding:9px 10px;font-size:14px}
+.discover-suggestions button span{flex:none}
+.discover-row-break{display:none}
+.discover-toolbar{margin-top:0}
+.mp-header{min-height:72px;align-items:center}
+.mp-header-meta{padding-top:0}
+.discover-assist-copy h2{margin-top:0}
+@media(max-width:700px){.discover-art{width:72px;height:72px}.discover-listing-title{flex-direction:row;align-items:center}}
+@media(max-width:1200px){.discover-row-break{display:none}.discover-suggestions{gap:10px}.discover-assist{padding-right:0;padding-bottom:50px}}
+@media(hover:none){.discover-compare{position:static;opacity:1;transform:none;align-self:flex-start}.discover-listing{flex-wrap:wrap}.discover-listing:hover .discover-card-meta,.discover-listing:focus-within .discover-card-meta,.discover-listing:has(.discover-compare[aria-pressed="true"]) .discover-card-meta{padding-right:0}}
+@media(prefers-reduced-motion:reduce){.discover-listing,.discover-hover-arrow,.discover-compare{transition:none}}

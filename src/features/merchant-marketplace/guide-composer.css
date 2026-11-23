@@ -1,0 +1,13 @@
+.guide-shell{height:calc(100vh - 24px);min-height:0}
+.guide-scroll{min-height:0;overflow-y:auto}
+.guide-composer{width:calc(100% - 40px);max-width:768px;height:120px;display:flex;flex-direction:column;align-items:stretch;gap:0;border:1px solid #e0e5de;border-radius:18px;padding:0;box-shadow:0 1px 3px #1d1d160d;transition:border-color 150ms,box-shadow 150ms}
+.guide-composer:focus-within{border-color:#9bb79a;box-shadow:0 0 0 3px #b9d0bf40}
+.guide-composer textarea{flex:1;width:100%;min-height:64px;resize:none;border:0;outline:0;background:transparent;padding:16px;font:inherit;font-size:14px;line-height:20px;color:#0c0c09}
+.guide-composer textarea::placeholder{color:#7c7c67}
+.guide-composer-actions{display:flex;justify-content:space-between;align-items:center;padding:6px 10px 8px}
+.guide-composer-actions button{width:34px;height:34px;border:0;border-radius:999px;display:grid;place-items:center;transition:background-color 150ms,transform 150ms}
+.guide-composer-actions button img{width:20px;height:20px}
+.guide-composer-actions .guide-add{background:#fff;border:1px solid #e5e9e3;opacity:.6}
+.guide-composer-actions .guide-send{background:#015a59}
+.guide-composer-actions .guide-send:disabled{background:#015a59;opacity:.5}
+.guide-composer-actions .guide-send:not(:disabled):hover{background:#034b49;transform:translateY(-1px)}
