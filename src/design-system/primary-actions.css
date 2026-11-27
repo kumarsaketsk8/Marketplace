@@ -1,0 +1,7 @@
+/* Shared primary action across product, setup, agent, and dialog surfaces. */
+:is(.mp-primary,.ads-primary,.callback-submit,.mp2-explore,.app-primary-action,.my-products-empty button,.guide-feedback-footer button[type=submit],.af-button:not(.secondary)){display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:40px;padding:0 16px;border:1px solid #015a59;border-radius:8px;background:#015a59;color:#fff;font-family:inherit;font-size:14px;font-weight:600;line-height:20px;text-decoration:none;cursor:pointer}
+:is(.mp-primary,.ads-primary,.callback-submit,.mp2-explore,.app-primary-action,.my-products-empty button,.guide-feedback-footer button[type=submit],.af-button:not(.secondary)):hover:not(:disabled){background:#014b4a;border-color:#014b4a;color:#fff}
+:is(.mp-primary,.ads-primary,.callback-submit,.mp2-explore,.app-primary-action,.my-products-empty button,.guide-feedback-footer button[type=submit],.af-button:not(.secondary)):disabled{opacity:.5;cursor:not-allowed}
+:is(.callback-modal,.chargeback-checkout,.device-modal,.guide-feedback-dialog,.af-dialog,.purchase-dialog){text-align:left}
+
+.callback-success .callback-submit,.chargeback-payment-success .ads-primary{width:100%}

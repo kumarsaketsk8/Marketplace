@@ -11,3 +11,7 @@
 .guide-composer-actions .guide-send{background:#015a59}
 .guide-composer-actions .guide-send:disabled{background:#015a59;opacity:.5}
 .guide-composer-actions .guide-send:not(:disabled):hover{background:#034b49;transform:translateY(-1px)}
+.guide-composer{border-color:#e8e8e3;border-radius:28px;box-shadow:none}
+.guide-composer-actions button{width:56px;height:40px}
+.guide-composer-actions .guide-add{background:#f4f4f0;border:1px solid transparent;opacity:1}
+.guide-composer .guide-composer-actions .guide-add:disabled{background:#f4f4f0;opacity:1}

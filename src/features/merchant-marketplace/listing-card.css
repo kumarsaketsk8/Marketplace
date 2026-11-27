@@ -25,7 +25,7 @@
 .discover-assist::before{content:"";position:absolute;z-index:-1;inset:0;pointer-events:none;background:radial-gradient(ellipse 45% 42% at 50% 47%,rgba(235,255,158,.28),rgba(245,183,192,.20) 45%,rgba(255,112,226,0) 85%);filter:blur(10px)}
 .discover-assist-copy h2{font-size:24px;line-height:32px;letter-spacing:-.5px}
 .discover-search{border-radius:32px}
-.discover-suggestions{display:flex;flex-wrap:wrap;gap:16px 24px;margin-top:38px}
+.discover-suggestions{display:flex;flex-wrap:wrap;gap:16px 16px;margin-top:38px}
 .discover-suggestions button{flex:0 0 auto;min-height:42px;background:#fff;border-color:#e8e8e3;padding:9px 10px;font-size:14px}
 .discover-suggestions button span{flex:none}
 .discover-row-break{display:none}

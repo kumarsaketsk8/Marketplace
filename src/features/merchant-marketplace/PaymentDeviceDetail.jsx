@@ -48,7 +48,7 @@ export default function PaymentDeviceDetail({ product, onBack, backLabel, onGuid
   const [allReviews, setAllReviews] = useState(false)
   const [openFaq, setOpenFaq] = useState(0)
   return <div className="device-detail">
-    <header className="device-header"><div><div className="device-breadcrumb"><button onClick={onBack} aria-label={`Back to ${backLabel}`}><img src={backIcon} alt=""/></button><button onClick={onBack}>{backLabel === 'Marketplace' ? 'Discover' : backLabel}</button><span>/</span><span>Pine Labs Mini Pro</span></div>
+    <header className="device-header"><div><div className="device-breadcrumb"><button onClick={onBack} aria-label={`Back to ${backLabel}`}><img src={backIcon} alt=""/></button><button onClick={onBack}>{backLabel === 'Store' ? 'Discover' : backLabel}</button><span>/</span><span>Pine Labs Mini Pro</span></div>
       <h1>Pine Labs Mini Pro</h1><div className="device-header-meta"><span><img src={usersIcon} alt=""/>Provided by PineLabs</span><i/><span><img src={headerStar} alt=""/>4/5 (1127 reviews)</span><i/><span><CircleDollarSign size={16}/>Starting @ ₹120 per month</span></div></div>
       <button className="device-ask" onClick={onGuide}><img src={guideImage} alt=""/> Ask Guide</button></header>
     <div className="device-content">

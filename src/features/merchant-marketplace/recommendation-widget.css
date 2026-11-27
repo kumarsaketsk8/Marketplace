@@ -23,7 +23,7 @@
 .discover-search .discover-composer-actions button{position:static;display:grid;place-items:center;height:36px;opacity:1}
 .discover-search .discover-add{width:56px;border-radius:999px;background:#f4f4f0;color:#0c0c09}
 .discover-search .discover-mic{width:36px;border-radius:8px;background:transparent;color:#0c0c09}
-.discover-search .discover-send{width:56px;border-radius:999px;background:#365314}
+.discover-search .discover-send{width:56px;border-radius:999px;background:#015a59}
 .discover-search .discover-send:disabled{opacity:1}
 .discover-search .discover-send img{width:18px;height:18px}
 .discover-row-break{display:block;flex-basis:100%;height:0}

@@ -1,0 +1,21 @@
+import { useState } from 'react'
+import { Search, ChevronDown, CreditCard, ArrowRight, Store } from 'lucide-react'
+import { MyProducts } from './MyProducts'
+import './my-products-option-two.css'
+
+const terminals=[
+ {model:'Touch A910',hardware:'HRD-110239874',pos:'POS-738723323881',date:'14 Jun 2026',time:'09:45 AM',store:'PineLabs - Noida Kiosk',mode:'Standalone'},
+ {model:'Touch C930',hardware:'HRD-330459876',pos:'POS-738723324892',date:'18 Jun 2026',time:'04:20 PM',store:'PineLabs - Sector 35',mode:'Integrated'},
+ {model:'Touch D940',hardware:'HRD-440569877',pos:'POS-738723325903',date:'20 Jun 2026',time:'06:25 PM',store:'PineLabs - Sector 21',mode:'Standalone'},
+ {model:'Touch F960',hardware:'HRD-660789879',pos:'POS-738723329914',date:'12 Jun 2026',time:'10:14 AM',store:'PineLabs - Sector 27',mode:'Integrated'},
+ {model:'Touch H980',hardware:'HRD-880909881',pos:'POS-738723330925',date:'19 Jun 2026',time:'05:10 PM',store:'PineLabs - Sector 10',mode:'Standalone'},
+ {model:'Touch I990',hardware:'HRD-990019882',pos:'POS-738723331936',date:'15 Jun 2026',time:'01:30 PM',store:'PineLabs - Sector 15',mode:'Standalone'},
+]
+export default function MyProductsOptionTwo({items,onDiscover,onOpen}){
+ const [tab,setTab]=useState('terminals'),[query,setQuery]=useState(''),[mode,setMode]=useState('all')
+ const devices=items.filter(x=>x.type==='Pine Labs device'&&x.status==='Active')
+ const services=items.filter(x=>x.type?.includes('agent'))
+ const partnerApps=items.filter(x=>!x.type?.includes('agent')&&x.type!=='Pine Labs device')
+ const shown=(devices.length?terminals:[]).filter(x=>[x.model,x.hardware,x.pos,x.store].join(' ').toLowerCase().includes(query.toLowerCase())&&(mode==='all'||x.mode===mode))
+ return <div className="mp2"><header className="mp2-header"><div><h1>My products</h1><p>Manage your terminals, services and partner apps in one place.</p></div><button className="mp2-explore" onClick={onDiscover}><Store size={16}/> Explore Store</button></header><main className="mp2-main"><div className="mp2-tabs" role="tablist" aria-label="My products categories"><button role="tab" aria-selected={tab==='terminals'} onClick={()=>setTab('terminals')}>Terminals</button><button role="tab" aria-selected={tab==='services'} onClick={()=>setTab('services')}>Services</button><button role="tab" aria-selected={tab==='partners'} onClick={()=>setTab('partners')}>Partner apps</button></div>{tab==='terminals'?<section className="mp2-terminals"><div className="mp2-controls"><label className="mp2-search"><Search size={17}/><span className="sr-only">Search terminals</span><input placeholder="Search by device or POS ID" value={query} onChange={e=>setQuery(e.target.value)}/></label><label className="mp2-select"><span className="sr-only">Filter by mode</span><select value={mode} onChange={e=>setMode(e.target.value)}><option value="all">All modes</option><option>Standalone</option><option>Integrated</option></select><ChevronDown size={15}/></label></div><div className="mp2-table-wrap"><table><thead><tr><th>Hardware model ID</th><th>POS ID</th><th>Installation date</th><th>Store name</th><th>Mode</th><th><span className="sr-only">Details</span></th></tr></thead><tbody>{shown.map(row=><tr key={row.hardware}><td><strong>{row.model}</strong><small>{row.hardware}</small></td><td>{row.pos}</td><td>{row.date}<small>{row.time}</small></td><td>{row.store}<small>PineLabs, Candor TechSpace, Noida, 584800</small></td><td><span className={`mp2-mode ${row.mode.toLowerCase()}`}><i/>{row.mode}</span></td><td><button className="mp2-detail" aria-label={`View ${row.model} ${row.hardware} details`} onClick={()=>onOpen({...devices[0],title:row.model,desc:'Payment terminal configured for your store.',price:'To be confirmed',quantity:1,terminal:row})}><ArrowRight size={16}/></button></td></tr>)}</tbody></table>{!shown.length&&<div className="mp2-empty"><CreditCard size={22}/><strong>No terminals found</strong><p>{devices.length?'Try another search or mode.':'Your active terminals will appear here.'}</p></div>}</div><p className="mp2-footnote">{shown.length} of {devices.length?terminals.length:0} terminals</p></section>:<MyProducts key={tab} showPurchaseDetails={tab==='partners'} items={tab==='services'?services:partnerApps} onDiscover={onDiscover} onOpen={onOpen}/>}</main></div>
+}
